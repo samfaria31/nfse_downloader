@@ -1,0 +1,5 @@
+PySide6
+requests
+pywin32
+cryptography
+loguru

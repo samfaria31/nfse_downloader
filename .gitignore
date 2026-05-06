@@ -1,0 +1,15 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Pastas de compilação/executáveis
+build/
+dist/
+*.exe
+*.pkg
+*.dll
+
+# Cache do Python
+__pycache__/
+*.pyc
